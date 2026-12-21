@@ -1,0 +1,209 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600;700&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>B-day gift for my cutie ♡</title>
+
+    <link rel="stylesheet" href="intro.css">
+</head>
+
+<body>
+
+    <div class="intro-screen" id="introScreen">
+
+        <img src="assets/envelope.png" alt="A magical flying envelope" class="envelope">
+
+        <p class="intro-message">
+            You've received something special...
+        </p>
+
+    </div><!-- READY SCREEN -->
+
+<div class="ready-screen" id="readyScreen">
+
+    <video class="ready-background" autoplay muted loop playsinline>
+        <source src="assets/ready-background.mp4" type="video/mp4">
+    </video>
+
+    <h1>Ready, darling?</h1>
+
+</div>
+
+<!-- MAGICAL COUNTDOWN SCREEN -->
+
+<div class="countdown-screen" id="countdownScreen">
+
+    <div class="countdown-decor" id="countdownDecor"></div>
+
+    <div class="countdown-center">
+
+        <span class="big-sparkle">✧</span>
+
+        <span id="countdownNumber">3</span>
+
+        <span class="big-sparkle">✧</span>
+
+    </div>
+
+</div>
+<!-- ORIGINAL BIRTHDAY WEBSITE -->
+
+<!-- MAGICAL MUSIC SELECTION -->
+
+<section id="musicSelection" class="music-selection">
+
+    <!-- Floating background decorations -->
+    <div class="music-decorations" aria-hidden="true">
+        <span class="music-cloud cloud-a">☁</span>
+        <span class="music-cloud cloud-b">☁</span>
+        <span class="music-cloud cloud-c">☁</span>
+
+        <span class="music-star star-a">✦</span>
+        <span class="music-star star-b">✧</span>
+        <span class="music-star star-c">✦</span>
+        <span class="music-star star-d">✧</span>
+        <span class="music-star star-e">✦</span>
+
+        <span class="music-flower flower-a">✿</span>
+        <span class="music-flower flower-b">✿</span>
+        <span class="music-flower flower-c">✿</span>
+        <span class="music-flower flower-d">✿</span>
+    </div>
+
+    <!-- Heading -->
+    <div class="music-heading">
+        <p class="music-eyebrow">✧ A LITTLE SOUNDTRACK FOR YOU ✧</p>
+        <h1>Choose the song to continue</h1>
+        <p>Pick the melody for our next little chapter ♡</p>
+    </div>
+
+    <!-- Three music players -->
+    <div class="music-grid">
+
+        <!-- SONG 1 -->
+        <button class="music-card" data-song="1" type="button">
+
+            <span class="player-bow" aria-hidden="true">🎀</span>
+
+            <div class="music-cover">
+                <img src="assets/cover1.jpg"
+                     alt="AM album artwork">
+            </div>
+
+            <div class="music-info">
+                <h2>I Wanna Be Yours</h2>
+                <p>Arctic Monkeys</p>
+            </div>
+
+            <div class="player-progress">
+                <div class="player-progress-line"></div>
+            </div>
+
+            <div class="player-controls" aria-hidden="true">
+                <span>◀◀</span>
+                <span class="player-main-icon">▶</span>
+                <span>▶▶</span>
+            </div>
+
+            <div class="player-volume" aria-hidden="true">
+                <span>♫</span>
+                <div class="volume-line"></div>
+                <span>♪</span>
+            </div>
+
+            <span class="player-flower" aria-hidden="true">✿</span>
+        </button>
+
+        <!-- SONG 2 -->
+        <button class="music-card" data-song="2" type="button">
+
+            <span class="player-bow" aria-hidden="true">🎀</span>
+
+            <div class="music-cover">
+                <img src="assets/cover2.jpg"
+                     alt="Until I Found You album artwork">
+            </div>
+
+            <div class="music-info">
+                <h2>Until I Found You</h2>
+                <p>Stephen Sanchez</p>
+            </div>
+
+            <div class="player-progress">
+                <div class="player-progress-line"></div>
+            </div>
+
+            <div class="player-controls" aria-hidden="true">
+                <span>◀◀</span>
+                <span class="player-main-icon">▶</span>
+                <span>▶▶</span>
+            </div>
+
+            <div class="player-volume" aria-hidden="true">
+                <span>♫</span>
+                <div class="volume-line"></div>
+                <span>♪</span>
+            </div>
+
+            <span class="player-flower" aria-hidden="true">✿</span>
+        </button>
+
+        <!-- SONG 3 -->
+        <button class="music-card" data-song="3" type="button">
+
+            <span class="player-bow" aria-hidden="true">🎀</span>
+
+            <div class="music-cover">
+                <img src="assets/cover3.jpg"
+                     alt="Blue album artwork">
+            </div>
+
+            <div class="music-info">
+                <h2>Blue</h2>
+                <p>yung kai</p>
+            </div>
+
+            <div class="player-progress">
+                <div class="player-progress-line"></div>
+            </div>
+
+            <div class="player-controls" aria-hidden="true">
+                <span>◀◀</span>
+                <span class="player-main-icon">▶</span>
+                <span>▶▶</span>
+            </div>
+
+            <div class="player-volume" aria-hidden="true">
+                <span>♫</span>
+                <div class="volume-line"></div>
+                <span>♪</span>
+            </div>
+
+            <span class="player-flower" aria-hidden="true">✿</span>
+        </button>
+
+    </div>
+</section>
+
+<div id="birthdayPage" class="birthday-page">
+    <iframe
+        id="birthdayFrame"
+        src="index.html"
+        title="Birthday surprise">
+    </iframe>
+</div>
+<div id="storybookPage" class="storybook-page">
+    <iframe
+        src="storybook.html"
+        title="Birthday storybook">
+    </iframe>
+</div>
+<audio id="birthdayMusic" preload="auto">
+    <source src="assets/birthday-song.mp3" type="audio/mpeg">
+</audio>
+    <script src="intro.js"></script>
+</body>
+</html>

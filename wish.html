@@ -1,0 +1,40 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Little Birthday Wish 💗</title>
+    <link rel="stylesheet" href="wish.css">
+</head>
+<body>
+
+    <main class="birthday-scene">
+
+        <video
+            class="scene-video-bg"
+            src="assets/birthday-scene.mp4"
+            autoplay muted loop playsinline>
+        </video>
+
+        <video
+            id="sceneVideo"
+            class="scene-video"
+            src="assets/birthday-scene.mp4"
+            autoplay muted loop playsinline>
+        </video>
+        <div id="effects-layer"></div>
+<div id="success-popup" class="success-popup">
+    <div class="success-card">
+        <h1>Yay, you did it! 🎂</h1>
+        <p>Your wish has been made ✨</p>
+        <button id="continue-button">
+            Continue to meet your friends 💗
+        </button>
+    </div>
+</div>
+    </main>
+
+    <script src="wish.js"></script>
+</body>
+</html>
